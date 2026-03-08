@@ -1,0 +1,25 @@
+VER: 2.26.2(26020493)
+PERMISSION: APP
+ABI: arm64-v8a
+MODEL: SM-S938B
+SDK: 36
+RELEASE: 16
+TARGET_SDK: 30
+---StackTrace---
+java.io.IOException: Connection to server failed: mhwb
+	at l.᩻۟۟.᩷(DAF6:45)
+	at l.᩹ܶۤ.ܶ(PAI1:82)
+	at l.᩹ܶۤ.ܽ(PAI1:439)
+	at l.ۤ᩸ܶ.᩷(G7T4:67)
+	at l.֡᩸ܶ.call(F7TJ:0)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1154)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:652)
+	at java.lang.Thread.run(Thread.java:1564)
+Caused by: java.net.UnknownHostException: mhwb
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:208)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+	at java.net.Socket.connect(Socket.java:646)
+	at l.ۚۗۤ.᩷(35A5:164)
+	at l.᩻۟۟.᩷(DAF6:22)
+	... 8 more
